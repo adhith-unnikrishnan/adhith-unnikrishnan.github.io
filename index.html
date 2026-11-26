@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhith Unnikrishnan | Data Scientist, MSc AI</title>
+<meta name="description" content="Adhith Unnikrishnan: data scientist with an MSc in Artificial Intelligence (Brunel University London) and a civil engineering degree (NIT Calicut). Projects in time-series forecasting, BI analytics and AI strategy.">
+<link rel="canonical" href="https://adhith-unnikrishnan.github.io/">
+<meta property="og:title" content="Adhith Unnikrishnan | Data Scientist, MSc AI">
+<meta property="og:description" content="Portfolio: time-series forecasting, BI analytics and AI strategy projects. MSc AI (Brunel University London), B.Tech Civil (NIT Calicut).">
+<meta property="og:url" content="https://adhith-unnikrishnan.github.io/">
+<meta property="og:type" content="profile">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Adhith Unnikrishnan","jobTitle":"Data Scientist","url":"https://adhith-unnikrishnan.github.io/","email":"mailto:adhithunnikrishnan1@gmail.com","alumniOf":["Brunel University London","National Institute of Technology Calicut"],"sameAs":["https://www.linkedin.com/in/adhith-unnikrishnan","https://github.com/adhith-unnikrishnan"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a personal portfolio read by recruiters and hiring managers
+   IDEA a metro map: one career line from civil engineering to AI, branching into three project lines
+   PICTURE the network diagram itself, each station a real project that links to its section
+   COLOUR white ground, black ink, line colours red (quant), blue (BI), green (AI strategy), amber (now)
+   TYPE Figtree 800 display + Figtree text
+   LAYOUT name and contact across the top, map full width beneath; phone: map turns into one vertical line */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111111,#eef1f5);--soft:light-dark(#555b63,#a9b1bb);--rule:light-dark(#e3e5e8,#262c35);--panel:light-dark(#f5f6f8,#161b22);--red:#e6261f;--blue:#0a5cff;--amber:#ffb400;--green:#00a05a}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+.links2{display:contents}
+nav b{font-weight:800;margin-right:auto;white-space:nowrap}
+nav a{text-decoration:none;font-weight:500;color:var(--soft);padding:6px 0}
+nav a:hover{color:var(--ink)}
+h1,h2,h3{line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,5.5vw,56px);font-weight:800}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;margin-bottom:10px}
+h3{font-size:20px;font-weight:800;line-height:1.2}
+p{margin:0 0 12px;max-width:68ch}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px 48px;align-items:end;padding-bottom:20px}
+.lede{font-size:18px;color:var(--soft);margin-top:14px}
+.facts{display:grid;gap:8px;font-size:15px}
+.facts div{display:flex;gap:10px;align-items:baseline}
+.dot{flex:none;width:12px;height:12px;border-radius:50%;border:3px solid currentColor;transform:translateY(1px)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);background:transparent;color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--panel)}
+.btn.solid:hover{background:color-mix(in srgb,var(--ink) 85%,var(--bg))}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.fig{position:relative;min-height:400px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.map{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+svg text{paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round;fill:var(--ink);font-family:Figtree,system-ui,sans-serif}
+svg a{cursor:pointer}
+svg a:hover text{fill:var(--blue)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;color:var(--soft);padding-top:14px}
+.legend span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.legend i{display:inline-block;width:26px;height:6px;border-radius:3px}
+.sec{border-top:1px solid var(--rule)}
+.head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start;margin-bottom:22px}
+.chip{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:18px}
+.head p{color:var(--soft);margin-top:6px}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px 48px}
+.bars{display:grid;gap:7px;font-size:14.5px}
+.bar{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 4.2em;gap:10px;align-items:center}
+.bar .t{position:relative;height:20px;background:var(--panel);border-radius:3px}
+.bar .f{position:absolute;inset:0 auto 0 0;border-radius:3px;background:color-mix(in srgb,var(--soft) 55%,transparent)}
+.bar.hl .f{background:var(--red)}
+.bar.hl{font-weight:700}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar .t::after{content:"";position:absolute;top:-4px;bottom:-4px;left:var(--half);border-left:2px dashed var(--ink)}
+.axis{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 4.2em;gap:10px;font-size:13px;color:var(--soft)}
+.axis div:nth-child(2){display:flex;justify-content:space-between}
+.note{font-size:14px;color:var(--soft)}
+ul.k{margin:0 0 14px;padding-left:20px}
+ul.k li{margin-bottom:6px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card p{font-size:15.5px;margin:0}
+.num{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px}
+.num b{font-size:20px;font-weight:800;display:block;line-height:1.1;white-space:nowrap}
+.links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:auto;padding-top:6px;font-weight:600;font-size:15px}
+.links a{min-height:32px;display:inline-flex;align-items:center}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;padding:3px 9px;border-radius:999px;border:1px solid var(--rule);background:var(--bg);white-space:nowrap}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px}
+.tl{list-style:none;margin:0;padding:0;border-left:6px solid var(--ink);margin-left:8px}
+.tl li{position:relative;padding:0 0 22px 24px}
+.tl li::before{content:"";position:absolute;left:-14px;top:3px;width:22px;height:22px;border-radius:50%;background:var(--bg);border:5px solid var(--ink)}
+.tl li.now::before{border-color:var(--amber)}
+.tl .when{font-size:14px;color:var(--soft);white-space:nowrap}
+.tl p{font-size:15.5px;margin:4px 0 0}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.skills h3{font-size:16px;margin-bottom:8px}
+.contact{background:#111;color:#fff}
+.contact .soft{color:#b9c0c8}
+.contact .btn{border-color:#fff;color:#fff}
+.contact .btn.solid{background:#fff;color:#111}
+.contact .btn:hover{background:#2a2f36}
+.contact .btn.solid:hover{background:#e6e6e6}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.cl{display:grid;gap:10px;font-size:16px}
+.cl div{display:flex;flex-wrap:wrap;gap:4px 12px}
+.cl span:first-child{color:#b9c0c8;width:5.5em}
+footer{font-size:14px;color:#b9c0c8;border-top:1px solid #2a2f36;margin-top:32px;padding-top:16px}
+#toast{min-height:1.4em;font-size:14px;color:#b9c0c8;margin-top:8px}
+@media(max-width:900px){.grid3{grid-template-columns:minmax(0,1fr)}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.feat{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.top,.two,.cgrid{grid-template-columns:minmax(0,1fr)}.fig{min-height:780px}nav .links2{display:none}}
+@media(max-width:600px){.bar,.axis{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 3.8em}.skills{grid-template-columns:minmax(0,1fr)}body{font-size:16px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Adhith Unnikrishnan</b><span class="links2"><a href="#featured">Featured</a><a href="#bi">BI &amp; analytics</a><a href="#strategy">AI strategy</a><a href="#experience">Experience</a><a href="#skills">Skills</a></span><a href="#contact">Contact</a></div></nav>
+
+<header class="band" style="padding-bottom:0">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h1>Adhith Unnikrishnan</h1>
+    <p class="lede">Data scientist with an MSc in Artificial Intelligence from Brunel University London and a civil engineering degree from NIT Calicut. I build forecasting, analytics and AI-strategy work end to end, and I test it honestly against simple baselines.</p>
+    <div class="btns">
+     <a class="btn solid" href="#contact">Get in touch</a>
+     <a class="btn" href="https://www.linkedin.com/in/adhith-unnikrishnan">LinkedIn</a>
+     <a class="btn" href="https://github.com/adhith-unnikrishnan">GitHub</a>
+    </div>
+   </div>
+   <div class="facts">
+    <div><span class="dot" style="color:var(--ink)"></span><span>MSc Artificial Intelligence, Brunel University London (Dec 2024): dissertation graded A&minus;, Dean's Prize for Innovation and Impact</span></div>
+    <div><span class="dot" style="color:var(--ink)"></span><span>B.Tech Civil Engineering, NIT Calicut (2023), CGPA 7.61 / 10</span></div>
+    <div><span class="dot" style="color:var(--amber)"></span><span>Now: data science intern at Luminar Technolab, and founder of an e-commerce store</span></div>
+    <div><span class="dot" style="color:var(--blue)"></span><span>Open to data science, ML, AI and quant roles in the UK, Europe, the Middle East and India</span></div>
+   </div>
+  </div>
+ </div>
+ <div class="wrap">
+  <div class="fig map" id="mapbox" role="img" aria-label="Career map drawn as a metro line: NIT Calicut, then Brunel University London, then Luminar Technolab and PETSILLE, branching into three project lines: quant research, BI and analytics, and AI strategy."><svg id="map"></svg></div>
+  <div class="legend"><span><i style="background:var(--ink)"></i>Education and work</span><span><i style="background:var(--red)"></i>Quant research</span><span><i style="background:var(--blue)"></i>BI and analytics</span><span><i style="background:var(--green)"></i>AI strategy</span><span>Click a station to jump to the project</span></div>
+ </div>
+</header>
+
+<section class="band" id="featured">
+ <div class="wrap">
+  <div class="head"><div class="chip" style="background:var(--red)">Q</div><div><h2>Can an LSTM predict the next 1-minute EUR/USD move? No, and the test shows why</h2><p>My MSc dissertation, re-examined and published with a leakage-free evaluation.</p></div></div>
+  <div class="feat">
+   <div>
+    <p>I tested an LSTM against ARIMA(5,1,0), ridge regression and four naive rules on <b>322,578 one-minute bars from 2023</b>. Every method landed between 49% and 51% directional accuracy on the test period, and none beat "next price = last price" on error.</p>
+    <p>When I re-ran the original dissertation pipeline, I found its headline accuracy came from predicting a smoothed target, whose direction is largely known in advance. I rebuilt the evaluation to rule that out:</p>
+    <ul class="k">
+     <li>predict the next real 1-minute return, not a moving average</li>
+     <li>fit scalers on the training period only and split strictly by time</li>
+     <li>give every model the same information at the same moment</li>
+     <li>report errors in pips, Cohen's kappa, ROC-AUC and 95% intervals</li>
+    </ul>
+    <p>A negative result, and a useful one: claims far above chance at this horizon usually point to the evaluation, not the model.</p>
+    <div class="tags"><span>Python</span><span>TensorFlow</span><span>LSTM</span><span>ARIMA</span><span>Time series</span><span>Walk-forward evaluation</span></div>
+    <div class="links"><a href="https://github.com/adhith-unnikrishnan/eurusd-lstm-forecasting">Code, results and review on GitHub</a></div>
+   </div>
+   <div>
+    <h3 style="margin-bottom:12px">Directional accuracy on the next 1-minute move</h3>
+    <div class="bars" id="bars"></div>
+    <div class="axis"><div></div><div><span>45%</span><span>50% = coin flip</span><span>55%</span></div><div></div></div>
+    <p class="note" style="margin-top:12px">Test period 27 Oct to 29 Dec 2023. LSTM is the average of three seeds (49.5% to 50.8%).</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band sec" id="bi">
+ <div class="wrap">
+  <div class="head"><div class="chip" style="background:var(--blue)">B</div><div><h2>BI and analytics: from messy source files to answers in plain English</h2><p>Three connected projects on one fictional 18-store UK retail chain. All data is synthetic; every repo has tests, CI and a live page.</p></div></div>
+  <div class="grid3">
+   <article class="card" id="p-pipeline"><h3>BI data prep pipeline</h3><p>An Alteryx-style Python workflow that blends four messy sources (Excel export, nested JSON, POS CSV, legacy pipe file) into a DuckDB star schema ready for Tableau or Power BI.</p>
+    <div class="num"><span><b>79.5k</b>clean fact rows</span><span><b>798</b>duplicates removed</span><span><b>15</b>logged quality rules</span></div>
+    <div class="tags"><span>pandas</span><span>DuckDB</span><span>SQL</span><span>Star schema</span><span>Data quality</span></div>
+    <div class="links"><a href="https://github.com/adhith-unnikrishnan/bi-data-prep-pipeline">Code</a></div></article>
+   <article class="card" id="p-dashboard"><h3>UK retail insights dashboard</h3><p>Visual, predictive and spatial analytics: KPI tiles, a back-tested 13-week forecast, a store map, seasonality heatmaps and anomaly detection that finds a planted store closure and nothing seasonal.</p>
+    <div class="num"><span><b>9.7%</b>forecast MAPE</span><span><b>10.0%</b>seasonal-naive benchmark</span></div>
+    <div class="tags"><span>Forecasting</span><span>Plotly</span><span>Geospatial</span><span>Anomaly detection</span></div>
+    <div class="links"><a href="https://adhith-unnikrishnan.github.io/retail-insights-dashboard/">Live dashboard</a><a href="https://github.com/adhith-unnikrishnan/retail-insights-dashboard">Code</a></div></article>
+   <article class="card" id="p-assistant"><h3>Conversational BI assistant</h3><p>Ask a business question in plain English; get SQL, an answer in words, the data and a chart. A governed semantic layer and a read-only SQL guard keep LLM-written queries safe. Includes a Pulse-style auto-insights digest.</p>
+    <div class="num"><span><b>2</b>engines: offline parser and Claude</span><span><b>1</b>semantic layer</span></div>
+    <div class="tags"><span>NL-to-SQL</span><span>LLM</span><span>Streamlit</span><span>DuckDB</span></div>
+    <div class="links"><a href="https://adhith-unnikrishnan.github.io/conversational-bi-assistant/">Live demo</a><a href="https://github.com/adhith-unnikrishnan/conversational-bi-assistant">Code</a></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="band sec" id="strategy">
+ <div class="wrap">
+  <div class="head"><div class="chip" style="background:var(--green)">S</div><div><h2>AI strategy: where an organisation stands, what to fund, and how to deploy it safely</h2><p>A consulting-style set built around one fictional £450m UK omnichannel retailer. Figures are illustrative.</p></div></div>
+  <div class="grid3">
+   <article class="card" id="p-maturity"><h3>AI and data maturity assessment</h3><p>An interactive diagnostic: 24 anchored questions across six dimensions, a radar against target and benchmark, weighted gaps and a three-horizon roadmap. A weakest-link rule stops a strong strategy score hiding a weak data foundation.</p>
+    <div class="num"><span><b>6</b>dimensions</span><span><b>24</b>questions</span><span><b>5</b>maturity levels</span></div>
+    <div class="tags"><span>JavaScript</span><span>Unit tests</span><span>Roadmapping</span></div>
+    <div class="links"><a href="https://adhith-unnikrishnan.github.io/ai-maturity-assessment/">Live tool</a><a href="https://github.com/adhith-unnikrishnan/ai-maturity-assessment">Code</a></div></article>
+   <article class="card" id="p-value"><h3>AI value case and roadmap</h3><p>Eight use cases built up from value drivers into 3-year NPV, ROI and payback, stress-tested with a 3,000-run Monte Carlo, prioritised on value and feasibility, and sequenced into three delivery waves.</p>
+    <div class="num"><span><b>£6.0m</b>investment</span><span><b>£8.0m/yr</b>run-rate benefit</span><span><b>29 mo</b>payback</span></div>
+    <div class="tags"><span>Financial modelling</span><span>Monte Carlo</span><span>Python</span></div>
+    <div class="links"><a href="https://adhith-unnikrishnan.github.io/ai-value-case-roadmap/">Live report</a><a href="https://github.com/adhith-unnikrishnan/ai-value-case-roadmap">Code</a></div></article>
+   <article class="card" id="p-rai"><h3>Responsible AI toolkit</h3><p>EU AI Act and UK-principles risk screening, then a fairness audit of a CV-shortlisting model: gender is excluded, yet career gaps act as a proxy. Mitigation trade-offs are shown openly and written into a generated model card.</p>
+    <div class="num"><span><b>0.82 → 1.00</b>disparate impact</span><span><b>−0.19 → −0.09</b>equal-opportunity gap</span></div>
+    <div class="tags"><span>Fairness</span><span>scikit-learn</span><span>EU AI Act</span><span>Model cards</span></div>
+    <div class="links"><a href="https://adhith-unnikrishnan.github.io/responsible-ai-toolkit/">Live report</a><a href="https://github.com/adhith-unnikrishnan/responsible-ai-toolkit">Code</a></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="band sec" id="experience">
+ <div class="wrap two">
+  <div>
+   <h2>Experience</h2>
+   <ul class="tl">
+    <li class="now"><span class="when">Sep 2026 to present</span><h3>Data Science Intern, Luminar Technolab</h3><p>NACTET-certified data science and AI programme with internship: Python, SQL, machine learning, deep learning, generative AI and Power BI. Writing reusable Python (OOP, exception handling, file I/O) and regex-based data extraction.</p></li>
+    <li class="now"><span class="when">Feb 2026 to present</span><h3>Founder, PETSILLE (Adgarrow Group LLC, US)</h3><p>Run an online pet-grooming store end to end: product and supplier research, sourcing and fulfilment. Built the Shopify storefront with custom CSS and automated workflows with n8n and agentic AI tools.</p></li>
+    <li id="p-fx"><span class="when">In development</span><h3>Systematic FX research framework</h3><p>A modular, multi-model research system for intraday EUR/USD with layered feature engineering, robust backtesting, risk controls and strict guards against look-ahead bias.</p></li>
+   </ul>
+  </div>
+  <div>
+   <h2>Education</h2>
+   <ul class="tl">
+    <li><span class="when">Graduated Dec 2024</span><h3>MSc Artificial Intelligence, Brunel University London</h3><p>Dissertation: EUR/USD forecasting with LSTM networks against ARIMA, supervised by Professor Zidong Wang. Graded A&minus; and awarded the Dean's Prize for Innovation and Impact in Master's Dissertations.</p></li>
+    <li><span class="when">Completed May 2023</span><h3>B.Tech Civil Engineering, National Institute of Technology Calicut</h3><p>CGPA 7.61 / 10. Final-year project: used computer vision to measure deformation and map the stress–strain behaviour of laterite blocks under load.</p></li>
+    <li><span class="when">School</span><h3>Kerala Higher Secondary and SSLC</h3><p>A+ in all subjects at both Class 10 and Class 12.</p></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="band sec" id="skills">
+ <div class="wrap">
+  <h2 style="margin-bottom:22px">Skills</h2>
+  <div class="skills">
+   <div><h3>Machine learning</h3><div class="tags"><span>Python</span><span>scikit-learn</span><span>TensorFlow</span><span>Deep learning</span><span>LSTM</span><span>Computer vision</span><span>Experiment design</span><span>Model evaluation</span></div></div>
+   <div><h3>Time series and quant</h3><div class="tags"><span>Forecasting</span><span>ARIMA</span><span>Backtesting</span><span>Monte Carlo</span><span>Financial modelling</span><span>Statistics</span></div></div>
+   <div><h3>Data and BI</h3><div class="tags"><span>SQL</span><span>DuckDB</span><span>MySQL</span><span>pandas</span><span>Power BI</span><span>Tableau</span><span>Data modelling</span><span>EDA</span></div></div>
+   <div><h3>GenAI and engineering</h3><div class="tags"><span>LLMs</span><span>NL-to-SQL</span><span>Agentic AI</span><span>n8n</span><span>Git</span><span>GitHub Actions</span><span>OOP</span><span>Regex</span><span>Responsible AI</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div class="cgrid">
+   <div>
+    <h2>Hiring for data science, ML, AI or quant?</h2>
+    <p class="soft">I'm based in Kerala, India and ready to relocate, with the UK as my first choice. I'll need visa sponsorship for roles abroad and can start immediately.</p>
+    <div class="btns"><button class="btn solid" id="copy" type="button">Copy email address</button><a class="btn" href="https://www.linkedin.com/in/adhith-unnikrishnan">Message on LinkedIn</a></div>
+    <div id="toast" aria-live="polite"></div>
+   </div>
+   <div class="cl">
+    <div><span>Phone</span><a href="tel:+916282559520" style="white-space:nowrap">+91 62825 59520</a></div>
+    <div><span>Email</span><a href="mailto:adhithunnikrishnan1@gmail.com">adhithunnikrishnan1@gmail.com</a></div>
+    <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/adhith-unnikrishnan">linkedin.com/in/adhith-unnikrishnan</a></div>
+    <div><span>GitHub</span><a href="https://github.com/adhith-unnikrishnan">github.com/adhith-unnikrishnan</a></div>
+   </div>
+  </div>
+  <footer>Project data is synthetic and the companies are fictional, except the EUR/USD study, which uses real 2023 HistData prices.</footer>
+ </div>
+</section>
+
+<script>
+{
+const acc=[["Reversal (opposite of last move)",50.90],["Ridge regression",50.65],["LSTM (avg of 3 seeds)",50.59,1],["ARIMA(5,1,0) one-step",50.57],["Always predict majority (up)",50.52],["Momentum (repeat last move)",49.05]];
+const lo=45,hi=55,pc=v=>((v-lo)/(hi-lo)*100).toFixed(2)+"%";
+const bars=document.getElementById("bars");
+bars.style.setProperty("--half",pc(50));
+bars.innerHTML=acc.map(([n,v,h])=>`<div class="bar${h?" hl":""}"><span>${n}</span><span class="t" style="--half:${pc(50)}"><span class="f" style="width:${pc(v)}"></span></span><span class="v">${v.toFixed(1)}%</span></div>`).join("");
+
+const ink="var(--ink)",C={k:ink,r:"var(--red)",b:"var(--blue)",g:"var(--green)",a:"var(--amber)"};
+const trunk=[["NIT Calicut","Civil eng. · 2023","#experience"],["Brunel, London","MSc AI · 2024","#experience"],["Luminar · PETSILLE","Now · 2026","#experience"]];
+const lines=[
+ {c:"r",name:"Quant research",st:[["EUR/USD LSTM vs ARIMA","#featured"],["FX research framework","#p-fx"]]},
+ {c:"b",name:"BI and analytics",st:[["Data prep pipeline","#p-pipeline"],["Retail dashboard","#p-dashboard"],["BI assistant","#p-assistant"]]},
+ {c:"g",name:"AI strategy",st:[["Maturity assessment","#p-maturity"],["AI value case","#p-value"],["Responsible AI","#p-rai"]]}];
+const s=document.getElementById("map");
+const stn=(x,y,col,big)=>`<circle cx="${x}" cy="${y}" r="${big?13:9}" fill="var(--bg)" stroke="${col}" stroke-width="${big?6:5}"/>`;
+const lab=(x,y,t,href,anchor,w,size)=>`<a href="${href}"><text x="${x}" y="${y}" text-anchor="${anchor||"middle"}" font-size="${size||15}" font-weight="${w||600}">${t}</text></a>`;
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight;let o="";
+ if(W>=760){
+  const yM=H*0.52,x0=36,xI=W*0.44,dy=H*0.32,lw=10;
+  const xs=trunk.map((_,i)=>x0+60+i*(xI-x0-110)/2);
+  const ys=[yM-dy,yM,yM+dy];
+  lines.forEach((L,i)=>{const y=ys[i],x1=xI+Math.abs(y-yM);o+=`<path d="M${xI} ${yM} L${x1} ${y} L${W-30} ${y}" fill="none" stroke="${C[L.c]}" stroke-width="${lw}" stroke-linejoin="round" stroke-linecap="round"/>`;});
+  o+=`<path d="M${x0} ${yM} L${xI} ${yM}" stroke="${ink}" stroke-width="${lw}" stroke-linecap="round"/>`;
+  lines.forEach((L,i)=>{const y=ys[i],x1=xI+dy+90,x2=W-80,n=L.st.length,step=(x2-x1)/(n-1||1);
+   o+=`<text x="${W-30}" y="${y+(i==2?34:-22)}" text-anchor="end" font-size="14" font-weight="800" style="fill:${C[L.c]}">${L.name}</text>`;
+   L.st.forEach(([t,h],j)=>{const x=n==2?x1+(x2-x1)*(j?0.62:0.12):x1+step*j;o+=stn(x,y,C[L.c]);o+=lab(x,i==2?y-24:y+34,t,h);});});
+  trunk.forEach(([t,sub,h],i)=>{const x=xs[i],big=i==2;o+=stn(x,yM,big?C.a:ink,big);o+=lab(x,yM-34,t,h,"middle",800,15);o+=`<text x="${x}" y="${yM+40}" text-anchor="middle" font-size="14" style="fill:var(--soft)">${sub}</text>`;});
+ }else{
+  const x=34,lw=9,top=34,all=[];
+  trunk.forEach(t=>all.push({c:"k",t:t[0],sub:t[1],h:t[2]}));
+  lines.forEach(L=>{all.push({c:L.c,head:L.name});L.st.forEach(([t,h])=>all.push({c:L.c,t,h}));});
+  const step=(H-top*2)/(all.length-1);
+  all.forEach((e,i)=>{if(i){const y=top+step*i;o+=`<path d="M${x} ${top+step*(i-1)} L${x} ${y}" stroke="${C[e.c]}" stroke-width="${lw}"/>`;}});
+  all.forEach((e,i)=>{const y=top+step*i;
+   if(e.head){o+=`<text x="${x+28}" y="${y+5}" font-size="14" font-weight="800" style="fill:${C[e.c]}">${e.head}</text>`;return;}
+   const big=i==2;o+=stn(x,y,big?C.a:C[e.c],big);
+   o+=lab(x+28,e.sub?y-2:y+5,e.t,e.h,"start",e.c=="k"?800:600,15);
+   if(e.sub)o+=`<text x="${x+28}" y="${y+17}" font-size="13" style="fill:var(--soft)">${e.sub}</text>`;});
+ }
+ s.innerHTML=o;};
+const ro=new ResizeObserver(draw);ro.observe(s);draw();
+
+const btn=document.getElementById("copy"),toast=document.getElementById("toast"),mail="adhithunnikrishnan1@gmail.com";
+btn.addEventListener("click",()=>{const done=()=>{toast.textContent="Copied: "+mail;};const fail=()=>{toast.textContent="Copy blocked here. Email: "+mail;};try{navigator.clipboard.writeText(mail).then(done,fail);}catch(e){fail();}});
+}
+</script>
+</body>
+</html>
