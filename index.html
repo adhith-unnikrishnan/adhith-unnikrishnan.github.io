@@ -116,7 +116,8 @@ ul.k li{margin-bottom:6px}
 footer{font-size:14px;color:#b9c0c8;border-top:1px solid #2a2f36;margin-top:32px;padding-top:16px}
 #toast{min-height:1.4em;font-size:14px;color:#b9c0c8;margin-top:8px}
 @media(max-width:900px){.grid3{grid-template-columns:minmax(0,1fr)}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.feat{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:760px){.top,.two,.cgrid{grid-template-columns:minmax(0,1fr)}.fig{min-height:780px}nav .links2{display:none}}
+@media(max-width:760px){.top,.two,.cgrid{grid-template-columns:minmax(0,1fr)}nav .links2{display:none}}
+@media(max-width:1100px){.fig{min-height:780px}}
 @media(max-width:600px){.bar,.axis{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 3.8em}.skills{grid-template-columns:minmax(0,1fr)}body{font-size:16px}}
 </style>
 </head>
@@ -278,25 +279,25 @@ bars.style.setProperty("--half",pc(50));
 bars.innerHTML=acc.map(([n,v,h])=>`<div class="bar${h?" hl":""}"><span>${n}</span><span class="t" style="--half:${pc(50)}"><span class="f" style="width:${pc(v)}"></span></span><span class="v">${v.toFixed(1)}%</span></div>`).join("");
 
 const ink="var(--ink)",C={k:ink,r:"var(--red)",b:"var(--blue)",g:"var(--green)",a:"var(--amber)"};
-const trunk=[["NIT Calicut","Civil eng. · 2023","#experience"],["Brunel, London","MSc AI · 2024","#experience"],["Luminar · PETSILLE","Now · 2026","#experience"]];
+const trunk=[["NIT Calicut","Civil · 2023","#experience"],["Brunel London","MSc AI · 2024","#experience"],["Luminar","Now · 2026","#experience"]];
 const lines=[
- {c:"r",name:"Quant research",st:[["EUR/USD LSTM vs ARIMA","#featured"],["FX research framework","#p-fx"]]},
- {c:"b",name:"BI and analytics",st:[["Data prep pipeline","#p-pipeline"],["Retail dashboard","#p-dashboard"],["BI assistant","#p-assistant"]]},
- {c:"g",name:"AI strategy",st:[["Maturity assessment","#p-maturity"],["AI value case","#p-value"],["Responsible AI","#p-rai"]]}];
+ {c:"r",name:"Quant research",st:[["EUR/USD LSTM study","#featured"],["FX framework","#p-fx"]]},
+ {c:"b",name:"BI and analytics",st:[["Data prep","#p-pipeline"],["Dashboard","#p-dashboard"],["BI assistant","#p-assistant"]]},
+ {c:"g",name:"AI strategy",st:[["AI maturity","#p-maturity"],["Value case","#p-value"],["Responsible AI","#p-rai"]]}];
 const s=document.getElementById("map");
 const stn=(x,y,col,big)=>`<circle cx="${x}" cy="${y}" r="${big?13:9}" fill="var(--bg)" stroke="${col}" stroke-width="${big?6:5}"/>`;
 const lab=(x,y,t,href,anchor,w,size)=>`<a href="${href}"><text x="${x}" y="${y}" text-anchor="${anchor||"middle"}" font-size="${size||15}" font-weight="${w||600}">${t}</text></a>`;
 const draw=()=>{
  const W=s.clientWidth,H=s.clientHeight;let o="";
- if(W>=760){
-  const yM=H*0.52,x0=36,xI=W*0.44,dy=H*0.32,lw=10;
+ if(W>=990){
+  const yM=H*0.52,x0=36,xI=W*0.38,dy=H*0.32,lw=10;
   const xs=trunk.map((_,i)=>x0+60+i*(xI-x0-110)/2);
   const ys=[yM-dy,yM,yM+dy];
   lines.forEach((L,i)=>{const y=ys[i],x1=xI+Math.abs(y-yM);o+=`<path d="M${xI} ${yM} L${x1} ${y} L${W-30} ${y}" fill="none" stroke="${C[L.c]}" stroke-width="${lw}" stroke-linejoin="round" stroke-linecap="round"/>`;});
   o+=`<path d="M${x0} ${yM} L${xI} ${yM}" stroke="${ink}" stroke-width="${lw}" stroke-linecap="round"/>`;
-  lines.forEach((L,i)=>{const y=ys[i],x1=xI+dy+90,x2=W-80,n=L.st.length,step=(x2-x1)/(n-1||1);
+  lines.forEach((L,i)=>{const y=ys[i],x1=xI+dy+90,x2=W-120,n=L.st.length,step=(x2-x1)/(n-1||1);
    o+=`<text x="${W-30}" y="${y+(i==2?34:-22)}" text-anchor="end" font-size="14" font-weight="800" style="fill:${C[L.c]}">${L.name}</text>`;
-   L.st.forEach(([t,h],j)=>{const x=n==2?x1+(x2-x1)*(j?0.62:0.12):x1+step*j;o+=stn(x,y,C[L.c]);o+=lab(x,i==2?y-24:y+34,t,h);});});
+   L.st.forEach(([t,h],j)=>{const x=x1+step*j;o+=stn(x,y,C[L.c]);o+=lab(x,i==2?y-24:y+34,t,h);});});
   trunk.forEach(([t,sub,h],i)=>{const x=xs[i],big=i==2;o+=stn(x,yM,big?C.a:ink,big);o+=lab(x,yM-34,t,h,"middle",800,15);o+=`<text x="${x}" y="${yM+40}" text-anchor="middle" font-size="14" style="fill:var(--soft)">${sub}</text>`;});
  }else{
   const x=34,lw=9,top=34,all=[];
